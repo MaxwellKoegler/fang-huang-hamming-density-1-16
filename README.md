@@ -18,7 +18,7 @@ The middle regime of the proof is computer-assisted: 1,295 explicit inequalities
 
 Run from this folder, for example `python3 src/verify_M.py B 0 4` (chunk 0 of 4). The `.out` files are the outputs of our runs; Appendix A of the paper lists every command. The largest check takes about 40 single-core minutes, split into chunks.
 
-The proof was developed with substantial AI assistance and checked by independent AI referees and the verification programs, as described in the paper's acknowledgements. It hasn't yet been checked by an independent human expert, so corrections, questions, and simplifications are very welcome: open an issue or email max.koeg@gmail.com.
+An AI system was used in developing and checking the proof (see the paper's acknowledgements). It hasn't yet been read by an independent human expert, so corrections, questions, and simplifications are very welcome: open an issue or email max.koeg@gmail.com.
 
 ## Citing and license
 
