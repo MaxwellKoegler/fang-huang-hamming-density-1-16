@@ -1,6 +1,6 @@
 # The Fang–Huang conjecture and the average Hamming distance of sets of density 1/16
 
-Maxwell Koegler · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24811372.svg)](https://doi.org/10.5281/zenodo.24811372) · [PDF](Koegler_Fang-Huang_Hamming_density_1-16.pdf) · source: `main.tex`
+Maxwell Koegler · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24811371.svg)](https://doi.org/10.5281/zenodo.24811371) · [PDF](Koegler_Fang-Huang_Hamming_density_1-16.pdf) · source: `main.tex`
 
 In 1977, Ahlswede and Katona asked how close together, on average, the points of a set in the Hamming cube can be. Subcubes were known to be optimal when the set makes up 1/2, 1/4, or 1/8 of the cube, and known to fail at 1/32. This paper proves a conjecture of Fang and Huang that settles 1/16: subcubes win there too. It also proves a stability version, sharp up to constants: a set that comes within δ of the minimum differs from some subcube in at most O(δ)·|F| points, independently of the dimension, and the same holds at density 1/8.
 
@@ -34,4 +34,4 @@ An AI system was used in developing and checking the proof (see the paper's ackn
 
 ## Citing and license
 
-Please cite the Zenodo record: Maxwell Koegler, *The Fang–Huang conjecture and the average Hamming distance of sets of density 1/16*, preprint (2026), [doi:10.5281/zenodo.24811372](https://doi.org/10.5281/zenodo.24811372). The paper is licensed under CC BY 4.0 and the code, including the Lean formalization, under the MIT License; see `LICENSE`.
+Please cite the Zenodo record: Maxwell Koegler, *The Fang–Huang conjecture and the average Hamming distance of sets of density 1/16*, preprint (2026), [doi:10.5281/zenodo.24811371](https://doi.org/10.5281/zenodo.24811371). The paper is licensed under CC BY 4.0 and the code, including the Lean formalization, under the MIT License; see `LICENSE`.
